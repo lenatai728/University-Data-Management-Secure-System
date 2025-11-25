@@ -16,6 +16,7 @@
 - MySQL (Percona-Server)
 
 ## Content
+```
 /Team7
     /code
         - app.py
@@ -37,6 +38,7 @@
             - student.html
     - project.pdf
     - video.mp4
+```
 
 ## Scenario
 Databases are widely used in universities now. Many records, such as student information and academic records, rely on databases for storage. This project is about data storage in a university and discusses how to protect sensitive information.
