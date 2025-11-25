@@ -1,0 +1,154 @@
+{% extends "base.html" %}
+{% block title %}DRO Dashboard{% endblock %}
+{% block content %}
+<h1>DRO Dashboard - Disciplinary Records Management</h1>
+
+<!-- Add New Record -->
+<h2>Add New Disciplinary Record</h2>
+<form action="/add_record" method="post">
+    <select name="student_id" required style="width:100%; padding:12px; margin:10px 0; border-radius:8px;">
+        <option value="">-- Select Student --</option>
+        {% for s in students %}
+        <option value="{{ s.id }}">
+            {{ s.first_name|default('') }} {{ s.last_name }} 
+        </option>
+        {% endfor %}
+    </select>
+
+    <textarea name="descriptions" placeholder="Enter reason for disciplinary action..." required
+        style="width:100%; height:100px; padding:12px; margin:10px 0; border-radius:8px;"></textarea>
+
+    <button type="submit" class="btn btn-success" style="padding:12px 30px; font-size:16px;">Add Record</button>
+</form>
+
+<!-- Query Records -->
+<div class="form-group">
+    <input type="text" id="searchInput" placeholder="Search by student name or description"
+        style="width:100%; padding:12px; font-size:16px; border-radius:8px; border:2px solid #667eea; margin-bottom:20px;">
+</div>
+
+<!-- View All Records -->
+<h2 style="margin-top:40px;">All Disciplinary Records</h2>
+<table id="recordsTable" style="width:100%; border-collapse:collapse;">
+    <thead>
+        <tr style="background:#667eea; color:white;">
+            <th style="padding:15px;">Student</th>
+            <th style="padding:15px;">Date</th>
+            <th style="padding:15px;">Description</th>
+            <th style="padding:15px;">Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for r in records %}
+        <tr style="border-bottom:1px solid #ddd;">
+            <td style="padding:15px;">
+                <strong>{{ r.s_first|default('') }} {{ r.s_last }} </strong><br>
+                <!-- <small style="color:#666;">Student ID: {{ r.student_id }}</small> -->
+            </td>
+            <td style="padding:15px;">{{ r.date }}</td>
+            <td style="padding:15px;">{{ r.descriptions }}</td>
+            <td style="padding:15px;">
+                <button class="btn btn-primary"
+                    onclick="openEditModal('{{ r.id }}', '{{ r.student_id }}', `{{ r.descriptions }}`)">
+                    Edit
+                </button>
+                <form action="/delete_record/{{ r.id }}" method="post" style="display:inline;">
+                    <button type="submit" class="btn btn-danger"
+                        onclick="return confirm('Delete this record permanently?')">Delete</button>
+                </form>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<!-- Edit Modal -->
+<div id="editModal"
+    style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); z-index:9999;">
+    <div
+        style="background:white; margin:5% auto; padding:30px; max-width:600px; border-radius:15px; box-shadow:0 0 30px rgba(0,0,0,0.5);">
+        <h2>Edit Disciplinary Record</h2>
+        <form action="/update_record" method="post">
+            <input type="hidden" name="record_id" id="edit_id">
+
+            <label><strong>Student</strong></label>
+            <select name="student_id" id="edit_student_id" required
+                style="width:100%; padding:12px; margin:10px 0; border-radius:8px;">
+                {% for s in students %}
+                <option value="{{ s.id }}">
+                   {{ s.first_name|default('') }} {{ s.last_name }} (ID: {{ s.id }})
+                </option>
+                {% endfor %}
+            </select>
+
+            <label><strong>Description</strong></label>
+            <textarea name="descriptions" id="edit_descriptions" required
+                style="width:100%; height:120px; padding:12px; margin:10px 0; border-radius:8px;"></textarea>
+
+            <div style="text-align:right; margin-top:20px;">
+                <button type="submit" class="btn btn-success" style="padding:12px 30px;">Save Changes</button>
+                <button type="button" class="btn btn-danger" onclick="closeModal()"
+                    style="padding:12px 30px;">Cancel</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    
+    function openEditModal(id, student_id, desc) {
+        document.getElementById('edit_id').value = id;
+        document.getElementById('edit_student_id').value = student_id;
+        // document.getElementById('edit_date').value = date;
+        document.getElementById('edit_descriptions').value = desc.replace(/`/g, "'");
+        document.getElementById('editModal').style.display = 'block';
+    }
+
+    function closeModal() {
+        document.getElementById('editModal').style.display = 'none';
+    }
+
+    // Live Search
+    document.getElementById('searchInput').addEventListener('keyup', function () {
+        let filter = this.value.toLowerCase();
+        let rows = document.querySelectorAll('#recordsTable tbody tr');
+        rows.forEach(row => {
+            let text = row.textContent.toLowerCase();
+            row.style.display = text.includes(filter) ? '' : 'none';
+        });
+    });
+
+    // Close modal when clicking outside
+    window.onclick = function (e) {
+        let modal = document.getElementById('editModal');
+        if (e.target === modal) {
+            closeModal();
+        }
+    }
+</script>
+
+<style>
+    input,
+    select,
+    textarea {
+        border: 2px solid #ddd;
+        font-size: 16px;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+        border-color: #667eea;
+        outline: none;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        margin: 5px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+</style>
+{% endblock %}

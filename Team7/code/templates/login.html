@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Login{% endblock %}
+{% block content %}
+<h1>Welcome to ComputingU</h1>
+<p style="text-align:center; color:#666;">PolyU's Management System</p>
+
+<div style="max-width:400px; margin:0 auto;">
+    
+    <form method="post" action="/login">
+        <h2>Login</h2>
+        <div class="form-group">
+            <input type="email" name="email" placeholder="Email" required>
+        </div>
+        <div class="form-group">
+            <input type="password" name="password" placeholder="Password" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Login</button>
+    </form>
+    
+    <div style="margin-top:30px; padding:15px; border-radius:10px;">
+        <h3>Test Accounts:</h3>
+        <ul>
+            <li><b>ARO:</b> danny@gmail.com / Danny12345678</li>
+            <li><b>DRO:</b> emily@gmail.com / Emily12345678</li>
+            <li><b>Student 1:</b> tom@gmail.com / Tom12345678</li>
+            <li><b>Student 2:</b> mary@gmail.com / Mary12345678</li>
+            <li><b>Student 3:</b> chris@gmail.com / Chris12345678</li>
+            <li><b>Guardian 1:</b> peter@gmail.com / Peter12345678</li>      
+            <li><b>Guardian 2:</b> winnie@gmail.com / Winnie12345678</li>      
+        </ul>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,166 @@
+2025-11-19 00:06:49,895 - app - INFO - [LOGIN]: Role ARO with id 1
+2025-11-19 00:20:21,458 - app - INFO - [LOGOUT]: Role ARO with id 1
+2025-11-19 00:27:36,222 - app - INFO - [LOGIN]: Role ARO with id 1
+2025-11-19 00:27:41,214 - app - INFO - [ADD GRADE]: Role ARO with id 1 added Grade of Student (id): 1 with Course (id): 1 at Term: 2025S2. Rows affected: 1
+2025-11-19 00:27:50,603 - app - INFO - [UPDATE GRADE]: Role ARO with id 1 updated Grade (id): 6 with Course (id): 1 at Term: 2025S2. Rows affected: 1
+2025-11-19 00:27:53,425 - app - INFO - [DELETE GRADE]: Role ARO with id 1 deleted Grade (id): 6. Rows affected: 1
+2025-11-19 00:28:03,876 - app - INFO - [ADD GRADE]: Role ARO with id 1 added Grade of Student (id): 2 with Course (id): 1 at Term: 2025S2. Rows affected: 1
+2025-11-19 00:28:06,785 - app - INFO - [DELETE GRADE]: Role ARO with id 1 deleted Grade (id): 7. Rows affected: 1
+2025-11-19 00:28:33,087 - app - INFO - [LOGOUT]: Role ARO with id 1
+2025-11-19 00:28:53,887 - app - INFO - [LOGIN]: Role ARO with id 1
+2025-11-19 00:28:55,993 - app - INFO - [LOGOUT]: Role ARO with id 1
+2025-11-19 00:29:30,752 - app - INFO - [LOGIN]: Role ARO with id 1
+2025-11-19 00:29:32,197 - app - INFO - [LOGOUT]: Role ARO with id 1
+2025-11-19 00:29:57,025 - app - INFO - [LOGIN]: Role DRO with id 2
+2025-11-19 00:35:08,221 - app - INFO - [LOGIN]: Role DRO with id 2
+2025-11-19 00:35:19,917 - app - INFO - [LOGIN]: Role DRO with id 2
+2025-11-19 00:41:58,346 - app - INFO - [ADD RECORD]: Role DRO with id 2 added Record of Student (id): 1. Rows affected: 1
+2025-11-19 00:42:12,114 - app - INFO - [UPDATE RECORD]: Role DRO with id 2 updated Record (id): 3 of Student (id): 1. Rows affected: 1
+2025-11-19 00:42:17,190 - app - INFO - [DELETE RECORD]: Role DRO with id 2 deleted Record (id): 3. Rows affected: 1
+2025-11-19 00:42:22,503 - app - INFO - [LOGOUT]: Role DRO with id 2
+2025-11-19 00:42:28,639 - app - INFO - [LOGIN]: Role DRO with id 2
+2025-11-19 00:42:32,470 - app - INFO - [LOGOUT]: Role DRO with id 2
+2025-11-19 00:47:36,545 - app - INFO - [LOGIN]: Role ARO with id 1
+2025-11-19 00:47:38,115 - app - INFO - [LOGOUT]: Role ARO with id 1
+2025-11-19 00:54:19,626 - app - INFO - [LOGIN]: User with id 1
+2025-11-19 00:54:48,776 - app - INFO - [UPDATE INFO]: Role student with id 1. Rows affected: 1
+2025-11-19 00:55:09,075 - app - INFO - [UPDATE INFO]: Role student with id 1. Rows affected: 1
+2025-11-19 00:55:12,920 - app - INFO - [LOGOUT]: Role student with id 1
+2025-11-19 00:55:19,944 - app - INFO - [LOGIN]: User with id 2
+2025-11-19 00:55:23,157 - app - INFO - [LOGOUT]: Role student with id 2
+2025-11-19 00:55:28,945 - app - INFO - [LOGIN]: User with id 1
+2025-11-19 00:55:47,167 - app - INFO - [UPDATE INFO]: Role guardian with id 1. Rows affected: 1
+2025-11-19 00:56:03,266 - app - INFO - [UPDATE INFO]: Role guardian with id 1. Rows affected: 1
+2025-11-19 00:56:06,272 - app - INFO - [LOGOUT]: Role guardian with id 1
+2025-11-19 14:04:09,345 - app - INFO - [LOGIN]: Role ARO with id 1
+2025-11-19 15:20:15,356 - app - INFO - [LOGOUT]: Role ARO with id 1
+2025-11-19 15:20:20,731 - app - INFO - [LOGIN]: User with id 1
+2025-11-19 15:23:28,022 - app - INFO - [UPDATE INFO]: Role student with id 1. Rows affected: 1
+2025-11-19 15:23:30,323 - app - INFO - [LOGOUT]: Role student with id 1
+2025-11-19 15:23:38,988 - app - INFO - [LOGIN]: User with id 1
+2025-11-19 15:23:51,204 - app - INFO - [UPDATE INFO]: Role student with id 1. Rows affected: 1
+2025-11-19 15:24:30,272 - app - INFO - [LOGOUT]: Role student with id 1
+2025-11-19 15:24:36,716 - app - INFO - [LOGIN]: User with id 1
+2025-11-19 15:24:40,378 - app - INFO - [LOGOUT]: Role guardian with id 1
+2025-11-19 15:24:47,494 - app - INFO - [LOGIN]: Role DRO with id 2
+2025-11-19 15:26:04,365 - app - INFO - [ADD RECORD]: Role DRO with id 2 added Record of Student (id): 1. Rows affected: 1
+2025-11-19 15:26:22,968 - app - INFO - [UPDATE RECORD]: Role DRO with id 2 updated Record (id): 3 of Student (id): 1. Rows affected: 1
+2025-11-19 15:26:27,437 - app - INFO - [DELETE RECORD]: Role DRO with id 2 deleted Record (id): 3. Rows affected: 1
+2025-11-19 15:37:52,414 - app - INFO - [LOGOUT]: Role DRO with id 2
+2025-11-19 15:37:57,623 - app - INFO - [LOGIN]: User with id 1
+2025-11-19 15:52:43,570 - app - INFO - [LOGOUT]: Role student with id 1
+2025-11-19 15:52:48,356 - app - INFO - [LOGIN]: User with id 2
+2025-11-19 15:53:01,626 - app - INFO - [LOGOUT]: Role student with id 2
+2025-11-19 15:53:10,436 - app - INFO - [LOGIN]: User with id 1
+2025-11-19 15:53:31,150 - app - INFO - [LOGOUT]: Role guardian with id 1
+2025-11-19 15:53:37,340 - app - INFO - [LOGIN]: User with id 1
+2025-11-19 15:53:48,262 - app - INFO - [LOGOUT]: Role student with id 1
+2025-11-19 15:53:52,952 - app - INFO - [LOGIN]: Role ARO with id 1
+2025-11-19 15:53:58,285 - app - INFO - [LOGOUT]: Role ARO with id 1
+2025-11-19 15:54:03,659 - app - INFO - [LOGIN]: Role DRO with id 2
+2025-11-19 15:54:12,984 - app - INFO - [LOGOUT]: Role DRO with id 2
+2025-11-19 15:54:18,685 - app - INFO - [LOGIN]: Role ARO with id 1
+2025-11-19 16:02:46,627 - app - INFO - [LOGOUT]: Role ARO with id 1
+2025-11-19 16:06:57,885 - app - INFO - [LOGIN]: Role ARO with id 1
+2025-11-19 16:07:34,579 - app - INFO - [ADD GRADE]: Role ARO with id 1 added Grade of Student (id): 1 with Course (id): 5 at Term: 2025S2. Rows affected: 1
+2025-11-19 16:07:43,942 - app - INFO - [LOGOUT]: Role ARO with id 1
+2025-11-19 16:07:48,671 - app - INFO - [LOGIN]: User with id 1
+2025-11-19 16:11:37,351 - app - INFO - [LOGIN]: User with id 1
+2025-11-19 16:21:47,019 - app - INFO - [LOGIN]: User with id 3
+2025-11-19 16:22:28,110 - app - INFO - [LOGOUT]: Role student with id 3
+2025-11-19 16:24:27,365 - app - INFO - [LOGIN]: User with id 2
+2025-11-19 16:26:28,097 - app - INFO - [LOGOUT]: Role guardian with id 2
+2025-11-19 16:27:19,586 - app - INFO - [LOGIN]: User with id 3
+2025-11-19 16:27:23,444 - app - INFO - [LOGOUT]: Role student with id 3
+2025-11-19 16:28:08,768 - app - INFO - [LOGIN]: User with id 2
+2025-11-19 16:28:23,534 - app - INFO - [LOGOUT]: Role guardian with id 2
+2025-11-19 16:31:34,579 - app - INFO - [LOGIN]: Role ARO with id 1
+2025-11-19 16:32:39,842 - app - INFO - [ADD GRADE]: Role ARO with id 1 added Grade of Student (id): 3 with Course (id): 6 at Term: 2025S2. Rows affected: 1
+2025-11-19 16:32:41,743 - app - INFO - [DELETE GRADE]: Role ARO with id 1 deleted Grade (id): 7. Rows affected: 1
+2025-11-19 16:34:05,596 - app - INFO - [LOGOUT]: Role ARO with id 1
+2025-11-19 16:34:11,816 - app - INFO - [LOGIN]: Role DRO with id 2
+2025-11-19 16:34:21,288 - app - INFO - [LOGOUT]: Role DRO with id 2
+2025-11-19 16:34:29,511 - app - INFO - [LOGIN]: User with id 1
+2025-11-19 16:34:59,093 - app - INFO - [LOGOUT]: Role student with id 1
+2025-11-19 16:35:09,552 - app - INFO - [LOGIN]: User with id 2
+2025-11-19 16:35:26,388 - app - INFO - [LOGOUT]: Role student with id 2
+2025-11-19 16:35:37,684 - app - INFO - [LOGIN]: User with id 3
+2025-11-19 16:35:42,063 - app - INFO - [LOGOUT]: Role student with id 3
+2025-11-19 16:35:50,942 - app - INFO - [LOGIN]: User with id 2
+2025-11-19 16:35:55,837 - app - INFO - [LOGOUT]: Role guardian with id 2
+2025-11-19 16:40:22,197 - app - INFO - [LOGIN]: Role ARO with id 1
+2025-11-19 16:40:27,465 - app - INFO - [LOGOUT]: Role ARO with id 1
+2025-11-19 23:30:26,771 - app - INFO - [VALIDATION FAILED] Login password - IP: 127.0.0.1 | Reason: Message: Password must contain at least one uppercase letter
+2025-11-19 23:30:56,203 - app - WARNING - [SQL INJECTION ATTEMPT] Login password field - IP: 127.0.0.1 | Reason: Message: (Password) contains invalid characters
+2025-11-19 23:31:58,141 - app - WARNING - [LOGIN FAILED] Wrong password for staff danny@gmail.com - IP: 127.0.0.1
+2025-11-19 23:33:20,581 - app - INFO - [LOGIN SUCCESS]: Role ARO with id 1 - IP: 127.0.0.1
+2025-11-19 23:33:47,366 - app - INFO - [ADD GRADE SUCCESS]: ARO 1 added grade for student 1, course 1, term 2025S2
+2025-11-19 23:35:28,479 - app - INFO - [UPDATE GRADE SUCCESS]: ARO 1 updated grade ID 8 for student 1
+2025-11-19 23:36:05,781 - app - INFO - [DELETE GRADE SUCCESS]: ARO 1 deleted grade ID 8
+2025-11-19 23:39:15,937 - app - WARNING - [SQL INJECTION ATTEMPT] Comments field in add_grade - User: 1 IP: 127.0.0.1 | Value: """""""""""... | Comments cannot be only quotes
+2025-11-19 23:48:50,493 - app - INFO - [ADD GRADE SUCCESS]: ARO 1 added grade for student 1, course 1, term 2025S2
+2025-11-19 23:48:59,590 - app - INFO - [UPDATE GRADE SUCCESS]: ARO 1 updated grade ID 9 for student 1
+2025-11-19 23:49:02,884 - app - INFO - [DELETE GRADE SUCCESS]: ARO 1 deleted grade ID 9
+2025-11-19 23:49:26,293 - app - INFO - [VALIDATION FAILED] Invalid term format - User: 1 | Value: 1
+2025-11-19 23:49:34,236 - app - INFO - [ADD GRADE SUCCESS]: ARO 1 added grade for student 1, course 8, term 2025S1
+2025-11-19 23:49:38,599 - app - INFO - [DELETE GRADE SUCCESS]: ARO 1 deleted grade ID 10
+2025-11-19 23:49:41,171 - app - INFO - [LOGOUT]: Role ARO with id 1 - IP: 127.0.0.1
+2025-11-19 23:49:48,187 - app - INFO - [LOGIN SUCCESS]: Role DRO with id 2 - IP: 127.0.0.1
+2025-11-19 23:49:56,833 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: """"""""...
+2025-11-19 23:50:06,155 - app - INFO - [ADD RECORD]: Role DRO with id 2 added Record of Student (id): 1. Rows affected: 1
+2025-11-19 23:50:14,782 - app - INFO - [DELETE RECORD]: Role DRO with id 2 deleted Record (id): 3. Rows affected: 1
+2025-11-19 23:50:45,891 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: @===123...
+2025-11-19 23:51:59,890 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: 1 == OR...
+2025-11-19 23:52:41,580 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: ' OR 1=1 --...
+2025-11-19 23:52:49,363 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: " OR 1=1 --...
+2025-11-19 23:52:54,243 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: ') OR 1=1 --...
+2025-11-19 23:52:59,060 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: " OR "" = "...
+2025-11-19 23:53:05,412 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: ' UNION SELECT 1,2,3 --...
+2025-11-19 23:53:10,121 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: ' UNION SELECT NULL,NULL,NULL --...
+2025-11-19 23:53:15,502 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: ' UNION SELECT email, password, 1 FROM students --...
+2025-11-19 23:53:21,710 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: ' OR 'a'='a...
+2025-11-19 23:53:27,502 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: ') OR ('a'='a...
+2025-11-19 23:53:35,300 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: '; UPDATE students SET role='admin' WHERE id=1; --...
+2025-11-19 23:54:10,254 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: admin'--...
+2025-11-19 23:54:19,893 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: '; UPDATE students SET role='admin' WHERE id=1; --...
+2025-11-19 23:54:53,294 - app - INFO - [ADD RECORD]: Role DRO with id 2 added Record of Student (id): 1. Rows affected: 1
+2025-11-19 23:56:08,197 - app - INFO - [ADD RECORD]: Role DRO with id 2 added Record of Student (id): 1. Rows affected: 1
+2025-11-19 23:56:11,376 - app - INFO - [DELETE RECORD]: Role DRO with id 2 deleted Record (id): 5. Rows affected: 1
+2025-11-19 23:56:24,913 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: %' OR 1=1 --...
+2025-11-19 23:56:30,472 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: "; DROP DATABASE ComputingU; --...
+2025-11-19 23:56:37,980 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: ' OR SLEEP(5) --...
+2025-11-20 00:00:10,509 - app - INFO - [ADD RECORD]: Role DRO with id 2 added Record of Student (id): 1. Rows affected: 1
+2025-11-20 00:00:12,860 - app - INFO - [DELETE RECORD]: Role DRO with id 2 deleted Record (id): 6. Rows affected: 1
+2025-11-20 00:00:25,521 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: ' OR 1=1 --...
+2025-11-20 00:00:31,242 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: " OR 1=1 --...
+2025-11-20 00:00:36,326 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: ' UNION SELECT NULL,NULL,NULL --...
+2025-11-20 00:00:42,204 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: ' OR 'a'='a...
+2025-11-20 00:00:48,879 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: '; DROP TABLE students; --...
+2025-11-20 00:00:57,709 - app - INFO - [ADD RECORD]: Role DRO with id 2 added Record of Student (id): 1. Rows affected: 1
+2025-11-20 00:02:31,078 - app - INFO - [DELETE RECORD]: Role DRO with id 2 deleted Record (id): 7. Rows affected: 1
+2025-11-20 00:02:34,554 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in add_record - DRO: 2 IP: 127.0.0.1 | Value: admin'--...
+2025-11-20 00:02:43,236 - app - INFO - [ADD RECORD]: Role DRO with id 2 added Record of Student (id): 1. Rows affected: 1
+2025-11-20 00:02:45,511 - app - INFO - [DELETE RECORD]: Role DRO with id 2 deleted Record (id): 8. Rows affected: 1
+2025-11-20 00:02:50,766 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in update_record - DRO: 2 IP: 127.0.0.1 | Value: admin'--...
+2025-11-20 00:02:57,502 - app - INFO - [UPDATE RECORD]: Role DRO with id 2 updated Record (id): 4 of Student (id): 1. Rows affected: 1
+2025-11-20 00:03:06,125 - app - WARNING - [SQL INJECTION ATTEMPT] Descriptions field in update_record - DRO: 2 IP: 127.0.0.1 | Value: ' OR 1=1--...
+2025-11-20 00:07:01,453 - app - INFO - [LOGOUT]: Role DRO with id 2 - IP: 127.0.0.1
+2025-11-20 00:07:06,790 - app - INFO - [LOGIN SUCCESS]: Student with id 1 - IP: 127.0.0.1
+2025-11-20 00:09:08,245 - app - INFO - [LOGIN SUCCESS]: Guardian with id 1 - IP: 127.0.0.1
+2025-11-20 00:09:16,284 - app - INFO - [LOGOUT]: Role guardian with id 1 - IP: 127.0.0.1
+2025-11-20 00:09:21,207 - app - INFO - [LOGIN SUCCESS]: Guardian with id 2 - IP: 127.0.0.1
+2025-11-20 00:09:30,019 - app - INFO - [LOGOUT]: Role guardian with id 2 - IP: 127.0.0.1
+2025-11-20 00:09:50,292 - app - INFO - [LOGIN SUCCESS]: Student with id 1 - IP: 127.0.0.1
+2025-11-20 00:10:33,760 - app - INFO - [UPDATE INFO SUCCESS]: Student 1 updated personal info - IP: 127.0.0.1
+2025-11-20 00:10:45,627 - app - INFO - [UPDATE INFO SUCCESS]: Student 1 updated personal info - IP: 127.0.0.1
+2025-11-20 00:11:14,633 - app - INFO - [LOGOUT]: Role student with id 1 - IP: 127.0.0.1
+2025-11-20 00:11:24,202 - app - INFO - [LOGIN SUCCESS]: Student with id 3 - IP: 127.0.0.1
+2025-11-20 00:11:25,992 - app - INFO - [LOGOUT]: Role student with id 3 - IP: 127.0.0.1
+2025-11-20 00:11:31,733 - app - INFO - [LOGIN SUCCESS]: Guardian with id 1 - IP: 127.0.0.1
+2025-11-20 00:11:43,336 - app - INFO - [UPDATE INFO]: Role guardian with id 1. Rows affected: 1
+2025-11-20 00:11:52,987 - app - INFO - [UPDATE INFO]: Role guardian with id 1. Rows affected: 1
+2025-11-20 00:12:04,101 - app - INFO - [UPDATE INFO]: Role guardian with id 1. Rows affected: 1
+2025-11-20 00:12:10,275 - app - INFO - [LOGOUT]: Role guardian with id 1 - IP: 127.0.0.1
+2025-11-20 00:13:14,467 - app - INFO - [LOGIN SUCCESS]: Student with id 1 - IP: 127.0.0.1
+2025-11-20 00:14:51,595 - app - INFO - [UPDATE INFO SUCCESS]: Student 1 updated personal info - IP: 127.0.0.1
+2025-11-20 00:15:03,525 - app - INFO - [UPDATE INFO SUCCESS]: Student 1 updated personal info - IP: 127.0.0.1

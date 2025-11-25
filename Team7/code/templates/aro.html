@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+{% block title %}ARO Dashboard{% endblock %}
+{% block content %}
+<h1>ARO Dashboard - Manage Grades</h1>
+
+<h2>Add New Grade</h2>
+<form action="/add_grade" method="post">
+    <select name="student_id" required>
+        {% for s in students %}
+        <option value="{{ s.id }}">{{ s.first_name }} {{ s.last_name }}</option>
+        {% endfor %}
+    </select>
+    <select name="course_id" required>
+        {% for c in courses %}
+        <option value="{{ c.id }}">{{ c.course_name }}</option>
+        {% endfor %}
+    </select>
+    <input type="text" name="term" placeholder="2025S1" required>
+    <input type="text" name="grade" placeholder="A+" required>
+    <!-- <input type="text" name="comments" placeholder="Add your comments..." required> -->
+    <textarea name="comments" placeholder="Add your comments here..." required 
+        style="width:100%; height:100px; padding:12px; margin:10px 0; border-radius:8px;"></textarea>
+
+    <button type="submit" class="btn btn-success">Add Grade</button>
+</form>
+
+<!-- Query Grades -->
+<div class="form-group">
+    <input type="text" id="searchInput" placeholder="Search by student name or course name or term or grade or comments"
+        style="width:100%; padding:12px; font-size:16px; border-radius:8px; border:2px solid #667eea; margin-bottom:20px;">
+</div>
+
+<h2>All Grades</h2>
+<table id="gradesTable">
+    <thead>
+        <th>Student</th>
+        <th>Course</th>
+        <th>Term</th>
+        <th>Grade</th>
+        <th>Comments</th>
+        <th>Action</th>
+    </thead>
+    {% for g in grades %}
+    <tr>
+        <td>{{ g.s_first }} {{ g.s_last }} (ID: {{ g.student_id }})</td>
+        <td>{{ g.course_name }}</td>
+        <td>{{ g.term }}</td>
+        <td><strong>{{ g.grade }}</strong></td>
+        <td>{{ g.comments }}</td>
+        <td>
+            <button class="btn btn-primary"
+                onclick="openEditModal('{{ g.id }}', '{{ g.student_id }}', `{{ g.course_id }}`, `{{ g.term }}`, `{{ g.grade }}`, `{{ g.comments }}`)">
+                Edit
+            </button>
+            <form action="/delete_grade/{{ g.id }}" method="post" style="display:inline;">
+                <button type="submit" class="btn btn-danger">Delete</button>
+            </form>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+<!-- Edit Modal -->
+<div id="editModal"
+    style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); z-index:9999;">
+    <div
+        style="background:white; margin:5% auto; padding:30px; max-width:600px; border-radius:15px; box-shadow:0 0 30px rgba(0,0,0,0.5);">
+        <h2>Edit Grade</h2>
+        <form action="/update_grade" method="post">
+            <input type="hidden" name="grade_id" id="edit_id">
+
+            <label><strong>Student</strong></label>
+            <select name="student_id" id="edit_student_id" required
+                style="width:100%; padding:12px; margin:10px 0; border-radius:8px;">
+                {% for s in students %}
+                <option value="{{ s.id }}">
+                    {{ s.first_name|default('') }} {{ s.last_name }} (ID: {{ s.id }})
+                </option>
+                {% endfor %}
+            </select>
+
+            <label><strong>Course</strong></label>
+            <select name="course_id" id="edit_course_id" required
+                style="width:100%; padding:12px; margin:10px 0; border-radius:8px;">
+                {% for g in grades %}
+                <option value="{{ g.course_id }}">
+                    {{ g.course_name }} 
+                </option>
+                {% endfor %}
+            </select>
+
+            <label><strong>Term</strong></label>
+            <input type="text" name="term" id="edit_term" placeholder="2025S1" required
+                style="padding:12px; margin:10px 0;"
+            >
+            
+
+            <label><strong>Grade</strong></label>
+            <input type="text" name="grade" id="edit_grade" placeholder="A+" required
+                style="padding:12px; margin:10px 0;"
+            >
+
+            <label><strong>Comments</strong></label>
+            <input type="text" name="comments" id="edit_comments" placeholder="Add your comments" required
+                style="padding:12px; margin:10px 0;"
+            >
+
+            <div style="text-align:right; margin-top:20px;">
+                <button type="submit" class="btn btn-success" style="padding:12px 30px;">Save Changes</button>
+                <button type="button" class="btn btn-danger" onclick="closeModal()"
+                    style="padding:12px 30px;">Cancel</button>
+            </div>
+        </form>
+    </div>
+</div>
+<script>
+    function openEditModal(id, student_id, course_id, term, grade, comments) {
+        document.getElementById('edit_id').value = id;
+        document.getElementById('edit_student_id').value = student_id;
+        document.getElementById('edit_course_id').value = course_id;
+        document.getElementById('edit_term').value = term;
+        document.getElementById('edit_grade').value = grade.replace(/`/g, "'");
+        document.getElementById('edit_comments').value = comments.replace(/`/g, "'");
+        document.getElementById('editModal').style.display = 'block';
+    }
+    function closeModal() {
+        document.getElementById('editModal').style.display = 'none';
+    }
+    // search
+    document.getElementById('searchInput').addEventListener('keyup', function () {
+        let filter = this.value.toLowerCase();
+        let rows = document.querySelectorAll('#gradesTable tr');
+        rows.forEach(row => {
+            let text = row.textContent.toLowerCase();
+            row.style.display = text.includes(filter) ? '' : 'none';
+        });
+    });
+</script>
+{% endblock %}

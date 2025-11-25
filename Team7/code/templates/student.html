@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}Student Dashboard{% endblock %}
+{% block content %}
+
+<h1>Hello, {{ info.first_name }} {{ info.last_name }}!</h1>
+
+<div style="display: flex; align-items: center; justify-content: center;">
+    <p><strong>Email:</strong> {{ info.email }} | <strong>Phone:</strong> {{ info.phone }} | <strong>Enrollment Year:</strong> {{ info.enrollment_year }} | <strong>Guardian Name:</strong> {{ guardian.first_name }} {{ guardian.last_name }} (Relation: {{ info.guardian_relation }})</p>
+</div>
+
+<h2>Update My Info</h2>
+<form action="/update_student_info" method="post">
+    <div class="form-group">
+        <input type="email" name="email" value="{{ info.email }}" placeholder="New Email" required>
+    </div>
+    <div class="form-group">
+        <input type="number" name="phone" value="{{ info.phone }}" placeholder="New Phone" required>
+    </div>
+    <div class="form-group">
+        <input type="text" name="address" value="{{ info.address }}" placeholder="New Address" required>
+    </div>
+    <div class="form-group">
+        <input type="password" name="password" placeholder="New Password" required>
+    </div>
+    <div class="form-group">
+        <input type="password" name="confirm_password" placeholder="Confirm New Password" required>
+    </div>
+    <button type="submit" class="btn btn-success">Update Personal Info</button>
+</form>
+
+<h2>My Grades</h2>
+<table>
+    <tr>
+        <th>Course</th>
+        <th>Term</th>
+        <th>Grade</th>
+        <th>Comments</th>
+    </tr>
+    {% for g in grades %}
+    <tr>
+        <td>{{ g.course_name }}</td>
+        <td>{{ g.term }}</td>
+        <td><strong>{{ g.grade }}</strong></td>
+        <td>{{ g.comments }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<h2>My Disciplinary Records</h2>
+{% if records %}
+<table>
+    <tr>
+        <th>Date</th>
+        <th>By Staff</th>
+        <th>Description</th>
+    </tr>
+    {% for r in records %}
+    <tr>
+        <td>{{ r.date }}</td>
+        <td>{{ r.staff_first_name }} {{ r.staff_last_name }}</td>
+        <td>{{ r.descriptions }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% else %}
+<p>No disciplinary records. Good job!</p>
+{% endif %}
+{% endblock %}

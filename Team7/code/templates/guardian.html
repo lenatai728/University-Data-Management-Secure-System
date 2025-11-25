@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block title %}Guardian Dashboard{% endblock %}
+{% block content %}
+<h1>Hello, Guardian {{ guardian.first_name }} {{ guardian.last_name }}!</h1>
+
+<h2>Update My Info</h2>
+<form action="/update_guardian_info" method="post">
+    <div class="form-group">
+        <input type="text" name="email" value="{{ guardian.email }}" placeholder="New Email" required>
+        <input type="number" name="phone" value="{{ guardian.phone }}"placeholder="New Phone" required>
+        <input type="password" name="password" placeholder="New Password" required>
+        <input type="password" name="confirm_password" placeholder="Confirm New Password" required>
+    </div>
+    <button type="submit" class="btn btn-success">Update Personal Info</button>
+</form>
+
+<h2>Grades</h2>
+<table>
+    <tr>
+        <th>Child</th>
+        <th>Course</th>
+        <th>Term</th>
+        <th>Grade</th>
+        <th>Comments</th>
+    </tr>
+    {% for g in grades %}
+    <tr>
+        <td><strong>{{ g.student_first_name }} {{ g.student_last_name }}</strong></td>
+        <td>{{ g.course_name }}</td>
+        <td>{{ g.term }}</td>
+        <td><strong>{{ g.grade }}</strong></td>
+        <td>{{ g.comments }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+
+<h2>Disciplinary Records</h2>
+{% if records %}
+<table id="recordsTable" style="width:100%; border-collapse:collapse;">
+    <thead>
+        <tr style="background:#667eea; color:white;">
+            <th style="padding:15px;">Child</th>
+            <th style="padding:15px;">Date</th>
+            <th style="padding:15px;">Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for r in records %}
+        <tr style="border-bottom:1px solid #ddd;">
+            <td style="padding:15px;">
+                <strong>{{ r.student_first_name|default('') }} {{ r.student_last_name }} </strong><br>
+                <!-- <small style="color:#666;">Student ID: {{ r.student_id }}</small> -->
+            </td>
+            <td style="padding:15px;">{{ r.date }}</td>
+            <td style="padding:15px;">{{ r.descriptions }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% else %}
+<p>No disciplinary records. Good job!</p>
+{% endif %}
+{% endblock %}
